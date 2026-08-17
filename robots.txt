@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://resources-mv3qgk.saturadar88win.xyz/sitemap.xml
